@@ -1,3 +1,3 @@
-Witamy na Wiki naszej aplikacji Gra terenowa!
+Witamy na Wiki naszej aplikacji 'Challenge App'!
 
 Po prawej stronie możesz wybrać interesującą Cię sekcję.
